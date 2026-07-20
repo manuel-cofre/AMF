@@ -7,6 +7,7 @@ import MissionVision from './components/pages/MissionVision';
 import Activities from './components/pages/Activities';
 import VolunteerForm from './components/forms/VolunteerForm';
 import ImmigrationAdvice from './components/pages/ImmigrationAdvice';
+import volunteerImage from './assets/volunteers-community.png';
 
 function App() {
   const [currentPage, setCurrentPage] = useState('nosotros');
@@ -56,41 +57,58 @@ function App() {
           aria-labelledby="volunteer-question-title"
           aria-describedby="volunteer-question-description"
         >
-          <div className="w-full max-w-md animate-fade-in rounded-2xl bg-white p-6 text-center shadow-2xl sm:p-8">
-            <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-orange-100">
-              <Heart className="h-8 w-8 text-orange-500" aria-hidden="true" />
+          <div className="w-full max-w-3xl animate-fade-in overflow-hidden rounded-3xl bg-white shadow-2xl md:grid md:grid-cols-2">
+            <div className="relative min-h-56 overflow-hidden md:min-h-[430px]">
+              <img
+                src={volunteerImage}
+                alt="Grupo de voluntarios preparando cajas de ayuda comunitaria"
+                className="absolute inset-0 h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-gray-950/55 via-transparent to-transparent" />
+              <div className="absolute bottom-5 left-5 right-5 text-left text-white">
+                <span className="inline-flex items-center rounded-full bg-orange-500/90 px-3 py-1 text-sm font-bold backdrop-blur-sm">
+                  <Heart className="mr-2 h-4 w-4 fill-current" aria-hidden="true" />
+                  Súmate a nuestra comunidad
+                </span>
+              </div>
             </div>
 
-            <h2
-              id="volunteer-question-title"
-              className="mb-3 text-3xl font-bold text-gray-900"
-            >
-              ¿Quieres ser voluntario?
-            </h2>
-            <p
-              id="volunteer-question-description"
-              className="mb-7 text-lg text-gray-600"
-            >
-              Tu tiempo y experiencia pueden hacer una gran diferencia en nuestra comunidad.
-            </p>
+            <div className="flex flex-col justify-center p-6 text-left sm:p-8 md:p-10">
+              <p className="mb-2 font-bold uppercase tracking-wider text-orange-500">
+                Tu ayuda transforma
+              </p>
+              <h2
+                id="volunteer-question-title"
+                className="mb-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl"
+              >
+                ¿Quieres ser voluntario?
+              </h2>
+              <p
+                id="volunteer-question-description"
+                className="mb-7 text-lg leading-relaxed text-gray-600"
+              >
+                Comparte tu tiempo y talento. Juntos podemos crear nuevas oportunidades para
+                las familias migrantes.
+              </p>
 
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <button
-                type="button"
-                onClick={() => setShowVolunteerQuestion(false)}
-                className="order-2 flex-1 rounded-lg border border-gray-300 px-5 py-3 font-medium text-gray-700 transition-colors hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2 sm:order-1"
-              >
-                No, continuar
-              </button>
-              <button
-                type="button"
-                onClick={goToVolunteerForm}
-                autoFocus
-                className="order-1 flex flex-1 items-center justify-center rounded-lg bg-gradient-to-r from-orange-500 to-red-500 px-5 py-3 font-medium text-white shadow-md transition-all hover:from-orange-600 hover:to-red-600 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 sm:order-2"
-              >
-                <Users className="mr-2 h-5 w-5" aria-hidden="true" />
-                Sí, quiero
-              </button>
+              <div className="flex flex-col gap-3">
+                <button
+                  type="button"
+                  onClick={goToVolunteerForm}
+                  autoFocus
+                  className="flex w-full items-center justify-center rounded-xl bg-gradient-to-r from-orange-500 to-red-500 px-5 py-3.5 font-bold text-white shadow-lg shadow-orange-200 transition-all hover:-translate-y-0.5 hover:from-orange-600 hover:to-red-600 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2"
+                >
+                  <Users className="mr-2 h-5 w-5" aria-hidden="true" />
+                  Sí, quiero ser voluntario
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowVolunteerQuestion(false)}
+                  className="w-full rounded-xl px-5 py-3 font-medium text-gray-600 transition-colors hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2"
+                >
+                  Ahora no, continuar al sitio
+                </button>
+              </div>
             </div>
           </div>
         </div>
