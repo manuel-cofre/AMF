@@ -18,23 +18,21 @@ const AboutUs: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-8 mb-12">
           <div className="bg-white rounded-2xl shadow-lg p-8 transform hover:scale-105 transition-all duration-300 animate-slide-left">
             <Heart className="w-12 h-12 text-orange-500 mb-4" />
-            <h2 className="text-2xl font-bold text-gray-800 mb-4">Nuestra Historia</h2>
+            <h2 className="text-2xl font-bold text-gray-800 mb-4">Misión</h2>
             <p className="text-gray-600 leading-relaxed">
-              Fundada en 2018, nuestra organización nació del deseo de crear un espacio seguro 
-              y de apoyo para las personas migrantes. Comenzamos como un pequeño grupo de voluntarios 
-              y hemos crecido hasta convertirnos en una organización reconocida por nuestro 
-              compromiso con la justicia social y los derechos humanos.
+              Fortalecer la integración de las personas migrantes mediante la articulación de redes de colaboración, el acompañamiento,
+               la orientación y la generación de espacios de encuentro entre la comunidad migrante, las instituciones públicas, privadas, 
+               la academia y la sociedad civil, promoviendo una convivencia intercultural basada en el respeto, la participación y el reconocimiento 
+               del aporte que la migración realiza al desarrollo de Chile.
             </p>
           </div>
 
           <div className="bg-white rounded-2xl shadow-lg p-8 transform hover:scale-105 transition-all duration-300 animate-slide-right">
             <Users className="w-12 h-12 text-red-500 mb-4" />
-            <h2 className="text-2xl font-bold text-gray-800 mb-4">Nuestro Equipo</h2>
+            <h2 className="text-2xl font-bold text-gray-800 mb-4">Visión</h2>
             <p className="text-gray-600 leading-relaxed">
-              Contamos con un equipo diverso de profesionales, abogados, trabajadores sociales 
-              y voluntarios comprometidos. Todos unidos por la pasión de ayudar y crear un 
-              impacto positivo en la vida de las personas que buscan un nuevo hogar y 
-              oportunidades en nuestro país.
+              Ser una organización referente en Chile por su capacidad de construir puentes de colaboración entre las personas migrantes, las instituciones
+               y la sociedad, impulsando comunidades donde la diversidad cultural fortalezca la convivencia, la participación ciudadana y el desarrollo territorial.
             </p>
           </div>
         </div>
